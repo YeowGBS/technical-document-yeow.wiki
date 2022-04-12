@@ -13,3 +13,5 @@ Here is my documentation.
 | col1 text | col2 text | col3 text |
 
 ![This is a girl,](https://github.com/YeowGBS/technical-document-yeow/blob/main/character_girl_normal.png)
+
+[linyeow.wong@sato-global.com](mailto:linyeow.wong@sato-global.com)
